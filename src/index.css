@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+:root {
+  --primary-color: #ffff;
+  --primary-bg-color: #fcf5eb;
+  --button-bg-color: #25d366;
+  --border-color: #0a0707;
+}
