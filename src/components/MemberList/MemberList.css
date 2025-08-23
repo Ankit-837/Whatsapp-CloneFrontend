@@ -1,0 +1,67 @@
+.memberlist-parent {
+  padding: 5px;
+  height: 100%;
+}
+.chat-first {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+}
+
+.chat-heading {
+  font-size: 18px;
+  color: rgb(39, 37, 37);
+}
+.plus-icons {
+  color: green;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+.search-bar-input {
+  border: 1px solid rgb(189, 184, 184);
+  width: 100%;
+  display: flex;
+  align-content: center;
+  padding: 2px;
+  border-radius: 8px;
+}
+.search-bar-input input {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  outline: none;
+}
+
+.chatMember-list {
+  min-height: 90%;
+  max-height: 90%;
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+}
+.chatMember-list::-webkit-scrollbar {
+  display: none;
+  scroll-behavior: smooth;
+}
+@media (max-width:850px) {
+  .memberlist-parent {
+  padding: 5px;
+  height: 100%;
+  /* overflow-y: scroll; */
+}
+.chatMember-list {
+  min-height: 87%;
+  max-height: 87%;
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+}
+  
+}

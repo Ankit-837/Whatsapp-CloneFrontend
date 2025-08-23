@@ -1,0 +1,34 @@
+/* EmojiPickerModal.css */
+
+.emoji-modal {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  z-index: 999; /* ensure it overlays content */
+  position: absolute;
+  bottom: 50px;
+  top: 80;
+  right: 0;
+  width: 100%;
+}
+
+.emoji-popup {
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: white;
+  float: right;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding-inline-end: 10px;
+  font-size: 30px;
+}

@@ -1,0 +1,55 @@
+.chat-member {
+  display: flex;
+  padding: 5px;
+  background-color: rgb(236, 236, 236);
+  cursor: pointer;
+  margin: 2px 0px;
+  border-radius: 10px;
+  transition: background 0.4s ease-in-out;
+}
+.chat-member:hover {
+  background-color: rgb(189, 184, 184);
+}
+.Dpimg {
+  /* border: 1px solid var(--border-color); */
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Avatar-img {
+  background-color: gray;
+  font-size: 20px;
+  color: white;
+}
+.Dpimg img {
+  width: 100%;
+  height: 100%;
+}
+.content-name {
+  width: 80%;
+  padding: 2px 8px;
+}
+.message {
+  color: gray;
+  font-size: 14px;
+  margin-inline-start: 5px;
+  margin-top: 5px;
+}
+.newmessage {
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.newmessage span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  background-color: rgb(6, 141, 6);
+  color: white;
+  padding: 5px;
+}

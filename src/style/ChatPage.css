@@ -1,0 +1,58 @@
+.Chatpage-parent {
+  display: flex;
+  height: 99.9vh;
+}
+.sidebar {
+  min-width: 60px;
+  padding: 5px;
+  height: 100%;
+  background-color: rgba(128, 128, 128, 0.219);
+}
+.member-list {
+  min-width: 450px;
+}
+
+.personal-chats {
+  width: 100%;
+}
+.bottom-bar {
+  display: none;
+}
+@media (max-width: 1100px) {
+  .member-list {
+    min-width: 300px;
+  }
+}
+
+@media (max-width: 850px) {
+  .personal-chats {
+    display: none;
+  }
+  .member-list {
+    width: 100%;
+  }
+}
+@media (max-width: 850px) {
+  .personal-chats {
+    display: none;
+  }
+  .member-list {
+    width: 100%;
+    max-height: calc(100% - 60px) !important;
+    overflow-y: scroll;
+  }
+  .Chatpage-parent {
+    flex-direction: column;
+  }
+  .sidebar {
+    display: none;
+  }
+  .bottom-bar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: antiquewhite;
+    height: 60px;
+  }
+}
